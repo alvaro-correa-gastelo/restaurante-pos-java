@@ -1,6 +1,6 @@
 # Sabor Peruano: punto de venta para restaurante
 
-Aplicación de escritorio en Java para manejar la carta, el personal, los insumos y las ventas de un restaurante. Lo hice para aprender análisis y diseño de sistemas; no está pensado para un negocio real.
+Aplicación de escritorio en Java para manejar la carta, el personal, los insumos y las ventas de un restaurante. Es un proyecto de práctica; no está pensado para un negocio real.
 
 ![Módulo de ventas](docs/images/ventas.png)
 
